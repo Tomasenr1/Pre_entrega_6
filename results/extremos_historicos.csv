@@ -1,0 +1,7 @@
+estacion,tmax_record,fecha_tmax_record,tmin_record,fecha_tmin_record,rango_absoluto,dias_40_o_mas,dias_con_helada,pct_dias_helada
+Mendoza Aero,44.4,2003-01-30,-7.8,1976-07-10,52.2,32,1454,6.4
+Córdoba Aero,42.4,2011-12-22,-8.3,2017-07-17,50.7,23,1054,4.5
+Neuquén Aero,42.3,1980-01-21,-12.8,1961-06-13,55.1,30,3566,15.1
+Salta Aero,39.9,1972-11-28,-9.4,1966-08-05,49.3,0,1347,5.8
+Buenos Aires Aeroparque,37.8,2013-12-27,-2.0,1977-07-16,39.8,0,4,0.0
+Ushuaia Aero,27.5,2004-02-09,-13.9,1958-06-18,41.4,0,2106,21.3

@@ -1,0 +1,7 @@
+estacion,desde,hasta,dias,tmax_vacios,tmin_vacios,tavg_vacios,descartados_flag_o_rango,descartados_tmax_menor_tmin,pct_tmax_valida,pct_tmin_valida,pct_tavg_valida
+Salta Aero,1956-02-01,2025-08-24,24666,4675,1453,2639,4,0,81.0,94.1,89.3
+Córdoba Aero,1956-02-02,2025-08-24,25391,5595,2116,5113,2,0,78.0,91.7,79.9
+Mendoza Aero,1957-06-30,2025-08-24,24555,5284,1687,4356,25,0,78.5,93.0,82.3
+Buenos Aires Aeroparque,1973-01-01,2025-08-24,18544,11511,5661,0,3,0,37.9,69.5,100.0
+Neuquén Aero,1956-08-01,2025-08-24,25022,4508,1354,3677,3,0,82.0,94.6,85.3
+Ushuaia Aero,1957-06-30,2025-08-24,15499,8299,5608,0,2,0,46.4,63.8,100.0

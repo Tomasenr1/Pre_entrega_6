@@ -1,0 +1,15 @@
+{
+  "limpieza_csv_a_parquet_ms": 633.9,
+  "consultas_ms": {
+    "calidad_datos": 26.4,
+    "promedios_mensuales": 21.3,
+    "extremos_historicos": 19.2,
+    "tendencia_decadas": 21.1,
+    "olas_de_calor": 30.9,
+    "nulos_no_aleatorios": 16.2
+  },
+  "benchmark_ms": {
+    "csv_crudo": 255.2,
+    "parquet": 15.6
+  }
+}

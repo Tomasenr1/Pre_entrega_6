@@ -1,0 +1,29 @@
+# CSV originales de NOAA (se descargan al ejecutar main.py; no se suben al repo)
+data/raw/
+
+# Archivos de base de datos de DuckDB: el análisis usa un motor embebido en memoria
+*.duckdb
+*.duckdb.wal
+*.db
+*.wal
+*.tmp.parquet
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDEs y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Documentos internos (no forman parte de la entrega)
+*.docx
+~$*

@@ -1,0 +1,24 @@
+estacion,decada,pct_dias_sin_tmax,tavg_dias_con_tmax,tavg_dias_sin_tmax,diferencia
+Salta Aero,2000s,30.6,17.03,16.82,-0.21
+Salta Aero,2010s,54.6,17.09,17.16,0.07
+Salta Aero,2020s,55.7,17.43,17.48,0.04
+Córdoba Aero,1980s,6.7,17.14,22.13,4.99
+Córdoba Aero,2000s,31.1,17.27,18.01,0.75
+Córdoba Aero,2010s,54.7,16.85,17.7,0.86
+Córdoba Aero,2020s,52.7,17.03,17.39,0.36
+Mendoza Aero,2000s,31.3,17.59,17.05,-0.53
+Mendoza Aero,2010s,54.2,17.98,17.59,-0.39
+Mendoza Aero,2020s,53.5,17.83,18.06,0.23
+Buenos Aires Aeroparque,1980s,71.3,17.79,17.98,0.19
+Buenos Aires Aeroparque,1990s,64.0,17.35,17.93,0.58
+Buenos Aires Aeroparque,2000s,50.4,17.53,18.36,0.83
+Buenos Aires Aeroparque,2010s,49.4,17.84,18.83,0.99
+Buenos Aires Aeroparque,2020s,48.5,17.78,18.53,0.75
+Neuquén Aero,2000s,25.4,15.08,15.21,0.13
+Neuquén Aero,2010s,50.4,15.23,15.49,0.27
+Neuquén Aero,2020s,50.9,15.44,15.85,0.42
+Ushuaia Aero,1980s,70.5,5.9,6.92,1.03
+Ushuaia Aero,1990s,48.0,5.41,6.04,0.63
+Ushuaia Aero,2000s,51.2,5.61,6.37,0.76
+Ushuaia Aero,2010s,50.0,5.48,6.65,1.17
+Ushuaia Aero,2020s,53.4,5.47,6.98,1.5

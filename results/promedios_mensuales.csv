@@ -1,0 +1,73 @@
+estacion,mes,tavg_media,anios_tavg,tmax_media,anios_tmax,tmin_media,anios_tmin
+Salta Aero,1,21.4,28,27.3,14,16.8,25
+Salta Aero,2,20.6,28,26.1,14,16.0,26
+Salta Aero,3,19.5,28,25.0,15,15.2,28
+Salta Aero,4,16.9,28,22.7,14,12.0,28
+Salta Aero,5,13.4,28,20.4,15,7.9,28
+Salta Aero,6,11.1,28,19.9,13,4.1,28
+Salta Aero,7,10.4,28,19.5,13,2.6,28
+Salta Aero,8,13.0,28,22.4,13,4.7,28
+Salta Aero,9,15.8,28,24.4,13,7.6,28
+Salta Aero,10,19.0,28,26.5,13,11.8,28
+Salta Aero,11,20.3,28,26.8,13,14.1,27
+Salta Aero,12,21.3,28,28.5,13,15.9,27
+Córdoba Aero,1,23.5,30,29.2,14,17.4,27
+Córdoba Aero,2,22.1,30,28.1,14,16.2,21
+Córdoba Aero,3,20.6,30,27.1,14,14.9,27
+Córdoba Aero,4,17.6,30,23.2,14,11.9,25
+Córdoba Aero,5,14.0,30,20.4,15,8.3,29
+Córdoba Aero,6,11.0,30,17.8,13,4.4,30
+Córdoba Aero,7,10.3,30,17.3,13,3.4,30
+Córdoba Aero,8,12.8,30,20.5,13,5.2,30
+Córdoba Aero,9,15.3,30,22.4,13,8.0,27
+Córdoba Aero,10,18.2,30,25.1,13,11.5,28
+Córdoba Aero,11,20.8,30,27.1,13,14.0,27
+Córdoba Aero,12,22.9,30,28.9,13,16.6,26
+Mendoza Aero,1,25.9,30,32.7,15,19.2,30
+Mendoza Aero,2,24.2,30,30.8,14,17.7,29
+Mendoza Aero,3,21.7,30,28.4,16,15.6,30
+Mendoza Aero,4,16.9,30,22.6,14,10.7,30
+Mendoza Aero,5,12.5,30,18.7,15,6.4,30
+Mendoza Aero,6,9.1,30,15.5,14,2.6,30
+Mendoza Aero,7,8.4,30,15.0,13,1.6,30
+Mendoza Aero,8,11.3,30,18.4,13,3.9,30
+Mendoza Aero,9,14.7,30,21.6,13,7.6,30
+Mendoza Aero,10,18.8,30,25.9,13,11.8,30
+Mendoza Aero,11,22.3,30,28.9,13,15.3,29
+Mendoza Aero,12,25.0,30,31.8,14,18.0,30
+Buenos Aires Aeroparque,1,24.5,29,29.3,1,20.7,26
+Buenos Aires Aeroparque,2,23.7,29,,0,20.0,23
+Buenos Aires Aeroparque,3,22.1,30,25.5,2,18.5,25
+Buenos Aires Aeroparque,4,18.5,30,21.4,1,15.1,25
+Buenos Aires Aeroparque,5,15.3,30,18.0,3,11.9,26
+Buenos Aires Aeroparque,6,12.3,30,,0,8.8,26
+Buenos Aires Aeroparque,7,11.3,30,,0,8.0,25
+Buenos Aires Aeroparque,8,12.9,30,,0,9.3,26
+Buenos Aires Aeroparque,9,14.7,30,,0,11.1,26
+Buenos Aires Aeroparque,10,17.6,30,19.7,1,14.1,24
+Buenos Aires Aeroparque,11,20.6,30,,0,16.7,24
+Buenos Aires Aeroparque,12,23.2,30,28.8,1,19.1,26
+Neuquén Aero,1,24.1,30,31.9,15,15.8,30
+Neuquén Aero,2,22.6,30,30.2,14,14.3,30
+Neuquén Aero,3,19.5,30,27.0,14,11.6,30
+Neuquén Aero,4,14.2,30,21.3,14,6.9,29
+Neuquén Aero,5,9.9,30,16.5,17,3.4,30
+Neuquén Aero,6,7.1,30,12.9,16,1.1,30
+Neuquén Aero,7,6.4,30,12.9,15,-0.2,30
+Neuquén Aero,8,8.8,30,16.2,14,1.4,30
+Neuquén Aero,9,12.0,29,18.9,13,4.4,29
+Neuquén Aero,10,15.7,30,23.3,13,8.2,30
+Neuquén Aero,11,19.5,30,26.7,13,11.8,30
+Neuquén Aero,12,22.4,30,30.0,14,14.6,30
+Ushuaia Aero,1,9.6,28,13.4,2,5.9,21
+Ushuaia Aero,2,9.5,27,,0,5.8,17
+Ushuaia Aero,3,8.4,29,12.6,2,4.7,22
+Ushuaia Aero,4,6.2,30,7.9,1,3.1,19
+Ushuaia Aero,5,4.2,30,7.5,6,1.6,18
+Ushuaia Aero,6,2.1,30,4.9,9,-0.5,17
+Ushuaia Aero,7,2.0,30,4.8,8,-0.7,21
+Ushuaia Aero,8,2.9,30,5.6,1,-0.1,23
+Ushuaia Aero,9,4.4,30,8.6,2,1.0,21
+Ushuaia Aero,10,6.2,29,,0,2.5,24
+Ushuaia Aero,11,7.6,30,,0,3.8,22
+Ushuaia Aero,12,8.7,29,15.8,1,4.8,22
